@@ -1,0 +1,23 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+scripts/out/
+__pycache__/
+*.pyc
+
+# configuração local do editor/assistente
+.claude/
+
+# sprites do cliente oficial e moldes extraídos dele: só estudo local, não versionar
+referencias-cliente/
+
+# saídas de teste da IA (várias geradas sobre moldes do cliente)
+testes-ia/
+
+# arte de terceiros usada só como referência de estudo
+docs/magicpixel/
+docs/estrategia/01-magicpixel-vs-nosso.png

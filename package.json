@@ -1,0 +1,32 @@
+{
+  "name": "tibia-sprite-studio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3210",
+    "build": "next build",
+    "start": "next start -p 3210",
+    "typecheck": "tsc --noEmit",
+    "test:pipeline": "tsx scripts/test-pipeline.ts",
+    "process:raw": "tsx scripts/process-raw.ts",
+    "ref:extract": "python -W ignore tools/client_ref/extract.py",
+    "preview:walls": "tsx scripts/preview-walls.ts",
+    "wall:guide": "tsx scripts/wall-guide.ts",
+    "volume:calibrate": "tsx scripts/volume-calibrate.ts",
+    "test:local": "tsx --env-file=.env.local scripts/local-test.ts"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "next": "^15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "sharp": "^0.34.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.6",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

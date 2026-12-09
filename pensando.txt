@@ -1,0 +1,17 @@
+Pensando as variações de um mesmo item para criação de sprites
+Eu considero que o tíbia tem duas frentes na sprite uma na direita e a de baixo que são as principais faces
+
+Projetos referência:
+https://magicpixel.art
+
+Doors:
+Aberta e fechada
+Default + Locked + Experience + House
+
+Outfit:
+Montado (direita, esquerda, frente, costas) + Quadros de movimento
+Parado (direita, esquerda, frente, costas) + Quadros de movimento
+
+Mount:
+Parado (direita, esquerda, frente, costas) + Quadros de movimento
+
