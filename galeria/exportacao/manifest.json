@@ -1,0 +1,961 @@
+{
+  "generator": "Tibia Sprite Studio",
+  "exportedAt": "2026-12-09T04:17:45.636Z",
+  "sets": [
+    {
+      "folder": "wall/wall-detailed-christmas-3382bc",
+      "type": "wall",
+      "style": "natal",
+      "subject": "detailed Christmas",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "overlay/h",
+          "label": "Enfeite H (sobreposto)",
+          "file": "overlay_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "overlay/v",
+          "label": "Enfeite V (sobreposto)",
+          "file": "overlay_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "overlay/corner",
+          "label": "Enfeite canto (sobreposto)",
+          "file": "overlay_corner.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "overlay/h_lights_off",
+          "label": "Pisca-pisca H (apagado)",
+          "file": "overlay_h_lights_off.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "overlay/h_lights_on",
+          "label": "Pisca-pisca H (aceso)",
+          "file": "overlay_h_lights_on.png",
+          "w": 256,
+          "h": 64
+        },
+        {
+          "key": "overlay/v_lights_off",
+          "label": "Pisca-pisca V (apagado)",
+          "file": "overlay_v_lights_off.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "overlay/v_lights_on",
+          "label": "Pisca-pisca V (aceso)",
+          "file": "overlay_v_lights_on.png",
+          "w": 256,
+          "h": 64
+        },
+        {
+          "key": "overlay/corner_lights_off",
+          "label": "Pisca-pisca canto (apagado)",
+          "file": "overlay_corner_lights_off.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "overlay/corner_lights_on",
+          "label": "Pisca-pisca canto (aceso)",
+          "file": "overlay_corner_lights_on.png",
+          "w": 256,
+          "h": 64
+        },
+        {
+          "key": "wall/h",
+          "label": "Horizontal",
+          "file": "wall_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/v",
+          "label": "Vertical",
+          "file": "wall_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/corner",
+          "label": "Canto",
+          "file": "wall_corner.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/pillar",
+          "label": "Poste",
+          "file": "wall_pillar.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/window_h",
+          "label": "Janela H",
+          "file": "wall_window_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/window_v",
+          "label": "Janela V",
+          "file": "wall_window_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/arch_h",
+          "label": "Passagem H",
+          "file": "wall_arch_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/arch_v",
+          "label": "Passagem V",
+          "file": "wall_arch_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_closed_h",
+          "label": "Porta H",
+          "file": "wall_door_default_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_closed_v",
+          "label": "Porta V",
+          "file": "wall_door_default_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_open_h",
+          "label": "Porta H aberta",
+          "file": "wall_door_default_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_open_v",
+          "label": "Porta V aberta",
+          "file": "wall_door_default_open_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_closed_h",
+          "label": "Porta trancada H",
+          "file": "wall_door_locked_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_closed_v",
+          "label": "Porta trancada V",
+          "file": "wall_door_locked_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_open_h",
+          "label": "Porta trancada H aberta",
+          "file": "wall_door_locked_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_open_v",
+          "label": "Porta trancada V aberta",
+          "file": "wall_door_locked_open_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_closed_h",
+          "label": "Porta de nível H",
+          "file": "wall_door_experience_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_closed_v",
+          "label": "Porta de nível V",
+          "file": "wall_door_experience_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_open_h",
+          "label": "Porta de nível H aberta",
+          "file": "wall_door_experience_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_open_v",
+          "label": "Porta de nível V aberta",
+          "file": "wall_door_experience_open_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_closed_h",
+          "label": "Porta de casa H",
+          "file": "wall_door_house_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_closed_v",
+          "label": "Porta de casa V",
+          "file": "wall_door_house_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_open_h",
+          "label": "Porta de casa H aberta",
+          "file": "wall_door_house_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_open_v",
+          "label": "Porta de casa V aberta",
+          "file": "wall_door_house_open_v.png",
+          "w": 64,
+          "h": 64
+        }
+      ]
+    },
+    {
+      "folder": "wall/wall-detailed-christmas-20e4d4",
+      "type": "wall",
+      "style": "natal",
+      "subject": "detailed Christmas",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "wall/h",
+          "label": "Horizontal",
+          "file": "wall_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/v",
+          "label": "Vertical",
+          "file": "wall_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/corner",
+          "label": "Canto",
+          "file": "wall_corner.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/pillar",
+          "label": "Poste",
+          "file": "wall_pillar.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/window_h",
+          "label": "Janela H",
+          "file": "wall_window_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/window_v",
+          "label": "Janela V",
+          "file": "wall_window_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/arch_h",
+          "label": "Passagem H",
+          "file": "wall_arch_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/arch_v",
+          "label": "Passagem V",
+          "file": "wall_arch_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_closed_h",
+          "label": "Porta H",
+          "file": "wall_door_default_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_closed_v",
+          "label": "Porta V",
+          "file": "wall_door_default_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_open_h",
+          "label": "Porta H aberta",
+          "file": "wall_door_default_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_open_v",
+          "label": "Porta V aberta",
+          "file": "wall_door_default_open_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_closed_h",
+          "label": "Porta trancada H",
+          "file": "wall_door_locked_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_closed_v",
+          "label": "Porta trancada V",
+          "file": "wall_door_locked_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_open_h",
+          "label": "Porta trancada H aberta",
+          "file": "wall_door_locked_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_open_v",
+          "label": "Porta trancada V aberta",
+          "file": "wall_door_locked_open_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_closed_h",
+          "label": "Porta de nível H",
+          "file": "wall_door_experience_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_closed_v",
+          "label": "Porta de nível V",
+          "file": "wall_door_experience_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_open_h",
+          "label": "Porta de nível H aberta",
+          "file": "wall_door_experience_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_open_v",
+          "label": "Porta de nível V aberta",
+          "file": "wall_door_experience_open_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_closed_h",
+          "label": "Porta de casa H",
+          "file": "wall_door_house_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_closed_v",
+          "label": "Porta de casa V",
+          "file": "wall_door_house_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_open_h",
+          "label": "Porta de casa H aberta",
+          "file": "wall_door_house_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_open_v",
+          "label": "Porta de casa V aberta",
+          "file": "wall_door_house_open_v.png",
+          "w": 64,
+          "h": 64
+        }
+      ]
+    },
+    {
+      "folder": "wall/wall-detailed-christmas-eb85d4",
+      "type": "wall",
+      "style": "natal",
+      "subject": "detailed Christmas",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "wall/h",
+          "label": "Horizontal",
+          "file": "wall_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/v",
+          "label": "Vertical",
+          "file": "wall_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/corner",
+          "label": "Canto",
+          "file": "wall_corner.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/pillar",
+          "label": "Poste",
+          "file": "wall_pillar.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/window_h",
+          "label": "Janela H",
+          "file": "wall_window_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/window_v",
+          "label": "Janela V",
+          "file": "wall_window_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/arch_h",
+          "label": "Passagem H",
+          "file": "wall_arch_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/arch_v",
+          "label": "Passagem V",
+          "file": "wall_arch_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_closed_h",
+          "label": "Porta H",
+          "file": "wall_door_default_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_closed_v",
+          "label": "Porta V",
+          "file": "wall_door_default_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_open_h",
+          "label": "Porta H aberta",
+          "file": "wall_door_default_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_default_open_v",
+          "label": "Porta V aberta",
+          "file": "wall_door_default_open_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_closed_h",
+          "label": "Porta trancada H",
+          "file": "wall_door_locked_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_closed_v",
+          "label": "Porta trancada V",
+          "file": "wall_door_locked_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_open_h",
+          "label": "Porta trancada H aberta",
+          "file": "wall_door_locked_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_locked_open_v",
+          "label": "Porta trancada V aberta",
+          "file": "wall_door_locked_open_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_closed_h",
+          "label": "Porta de nível H",
+          "file": "wall_door_experience_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_closed_v",
+          "label": "Porta de nível V",
+          "file": "wall_door_experience_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_open_h",
+          "label": "Porta de nível H aberta",
+          "file": "wall_door_experience_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_experience_open_v",
+          "label": "Porta de nível V aberta",
+          "file": "wall_door_experience_open_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_closed_h",
+          "label": "Porta de casa H",
+          "file": "wall_door_house_closed_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_closed_v",
+          "label": "Porta de casa V",
+          "file": "wall_door_house_closed_v.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_open_h",
+          "label": "Porta de casa H aberta",
+          "file": "wall_door_house_open_h.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "wall/door_house_open_v",
+          "label": "Porta de casa V aberta",
+          "file": "wall_door_house_open_v.png",
+          "w": 64,
+          "h": 64
+        }
+      ]
+    },
+    {
+      "folder": "item/item-santa-claus-hat-8b94eb",
+      "type": "item",
+      "style": "natal",
+      "subject": "Santa Claus hat",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "item/1/64",
+          "label": "Opção 1 (livre · Flux) 64×64",
+          "file": "item_1_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/1",
+          "label": "Opção 1 (livre · Flux) 32×32",
+          "file": "item_1.png",
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "folder": "item/item-sword-with-christmas-elements-6169ef",
+      "type": "item",
+      "style": "natal",
+      "subject": "sword with Christmas elements",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "item/1/64",
+          "label": "Opção 1 (livre · Flux) 64×64",
+          "file": "item_1_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/1",
+          "label": "Opção 1 (livre · Flux) 32×32",
+          "file": "item_1.png",
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "folder": "item/item-coroa-de-ouro-com-rubis-cb6c20",
+      "type": "item",
+      "style": "medieval",
+      "subject": "coroa de ouro com rubis",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "item/1/64",
+          "label": "Opção 1 (livre · Flux) 64×64",
+          "file": "item_1_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/1",
+          "label": "Opção 1 (livre · Flux) 32×32",
+          "file": "item_1.png",
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "folder": "item/item-bau-de-natal-f48c4f",
+      "type": "item",
+      "style": "celestial",
+      "subject": "baú de natal",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "item/1/64",
+          "label": "Opção 1 (livre · Flux) 64×64",
+          "file": "item_1_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/1",
+          "label": "Opção 1 (livre · Flux) 32×32",
+          "file": "item_1.png",
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "folder": "ground/ground-deserto-1c95a2",
+      "type": "ground",
+      "style": "deserto",
+      "subject": "deserto",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "ground/0",
+          "label": "Variação 1",
+          "file": "ground_0.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "ground/1",
+          "label": "Variação 2",
+          "file": "ground_1.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "ground/2",
+          "label": "Variação 3",
+          "file": "ground_2.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "ground/3",
+          "label": "Variação 4",
+          "file": "ground_3.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/edge_n",
+          "label": "Borda N",
+          "file": "border_edge_n.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/edge_e",
+          "label": "Borda L",
+          "file": "border_edge_e.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/edge_s",
+          "label": "Borda S",
+          "file": "border_edge_s.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/edge_w",
+          "label": "Borda O",
+          "file": "border_edge_w.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/outer_ne",
+          "label": "Canto ext. NE",
+          "file": "border_outer_ne.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/outer_nw",
+          "label": "Canto ext. NO",
+          "file": "border_outer_nw.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/outer_se",
+          "label": "Canto ext. SE",
+          "file": "border_outer_se.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/outer_sw",
+          "label": "Canto ext. SO",
+          "file": "border_outer_sw.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/inner_ne",
+          "label": "Canto int. NE",
+          "file": "border_inner_ne.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/inner_nw",
+          "label": "Canto int. NO",
+          "file": "border_inner_nw.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/inner_se",
+          "label": "Canto int. SE",
+          "file": "border_inner_se.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "border/inner_sw",
+          "label": "Canto int. SO",
+          "file": "border_inner_sw.png",
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "folder": "item/item-armadura-mistica-6b9279",
+      "type": "item",
+      "style": "celestial",
+      "subject": "armadura mistica",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "item/1/64",
+          "label": "Opção 1 (livre · Flux) 64×64",
+          "file": "item_1_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/1",
+          "label": "Opção 1 (livre · Flux) 32×32",
+          "file": "item_1.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "item/2/64",
+          "label": "Opção 2 (livre · Flux) 64×64",
+          "file": "item_2_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/2",
+          "label": "Opção 2 (livre · Flux) 32×32",
+          "file": "item_2.png",
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "folder": "item/item-armadura-mistica-luzes-transcendendo-armadura-de-deuses-379dc9",
+      "type": "item",
+      "style": "celestial",
+      "subject": "armadura mistica, luzes transcendendo, armadura de deuses",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "item/1/64",
+          "label": "Opção 1 (livre · Flux) 64×64",
+          "file": "item_1_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/1",
+          "label": "Opção 1 (livre · Flux) 32×32",
+          "file": "item_1.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "item/2/64",
+          "label": "Opção 2 (livre · Flux) 64×64",
+          "file": "item_2_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/2",
+          "label": "Opção 2 (livre · Flux) 32×32",
+          "file": "item_2.png",
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "folder": "item/item-armadura-mistica-luzes-transcendendo-armadura-de-deuses-dfe46f",
+      "type": "item",
+      "style": "medieval",
+      "subject": "armadura mistica, luzes transcendendo, armadura de deuses",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "item/1/64",
+          "label": "Opção 1 (livre · Flux) 64×64",
+          "file": "item_1_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/1",
+          "label": "Opção 1 (livre · Flux) 32×32",
+          "file": "item_1.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "item/2/64",
+          "label": "Opção 2 (livre · Flux) 64×64",
+          "file": "item_2_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/2",
+          "label": "Opção 2 (livre · Flux) 32×32",
+          "file": "item_2.png",
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "folder": "item/item-armadura-de-ossos-com-ombreiras-de-placa-com-caveira-43ef1f",
+      "type": "item",
+      "style": "medieval",
+      "subject": "armadura de ossos com ombreiras de placa com caveira",
+      "provider": "comfy:flux1-dev-fp8.safetensors",
+      "sprites": [
+        {
+          "key": "item/1/64",
+          "label": "Opção 1 (livre · Flux) 64×64",
+          "file": "item_1_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/1",
+          "label": "Opção 1 (livre · Flux) 32×32",
+          "file": "item_1.png",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "key": "item/2/64",
+          "label": "Opção 2 (livre · Flux) 64×64",
+          "file": "item_2_64.png",
+          "w": 64,
+          "h": 64
+        },
+        {
+          "key": "item/2",
+          "label": "Opção 2 (livre · Flux) 32×32",
+          "file": "item_2.png",
+          "w": 32,
+          "h": 32
+        }
+      ]
+    }
+  ]
+}

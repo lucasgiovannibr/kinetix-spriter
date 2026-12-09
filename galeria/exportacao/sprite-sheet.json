@@ -1,0 +1,1093 @@
+{
+  "frames": [
+    {
+      "key": "overlay/h",
+      "label": "Enfeite H (sobreposto)",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 0,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "overlay/v",
+      "label": "Enfeite V (sobreposto)",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 256,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "overlay/corner",
+      "label": "Enfeite canto (sobreposto)",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 512,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "overlay/h_lights_off",
+      "label": "Pisca-pisca H (apagado)",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 768,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "overlay/h_lights_on",
+      "label": "Pisca-pisca H (aceso)",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1024,
+      "y": 0,
+      "w": 256,
+      "h": 64
+    },
+    {
+      "key": "overlay/v_lights_off",
+      "label": "Pisca-pisca V (apagado)",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1280,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "overlay/v_lights_on",
+      "label": "Pisca-pisca V (aceso)",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1536,
+      "y": 0,
+      "w": 256,
+      "h": 64
+    },
+    {
+      "key": "overlay/corner_lights_off",
+      "label": "Pisca-pisca canto (apagado)",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1792,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "overlay/corner_lights_on",
+      "label": "Pisca-pisca canto (aceso)",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 0,
+      "y": 256,
+      "w": 256,
+      "h": 64
+    },
+    {
+      "key": "wall/h",
+      "label": "Horizontal",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 256,
+      "y": 256,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/v",
+      "label": "Vertical",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 512,
+      "y": 256,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/corner",
+      "label": "Canto",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 768,
+      "y": 256,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/pillar",
+      "label": "Poste",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1024,
+      "y": 256,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/window_h",
+      "label": "Janela H",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1280,
+      "y": 256,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/window_v",
+      "label": "Janela V",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1536,
+      "y": 256,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/arch_h",
+      "label": "Passagem H",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1792,
+      "y": 256,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/arch_v",
+      "label": "Passagem V",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 0,
+      "y": 512,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_closed_h",
+      "label": "Porta H",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 256,
+      "y": 512,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_closed_v",
+      "label": "Porta V",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 512,
+      "y": 512,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_open_h",
+      "label": "Porta H aberta",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 768,
+      "y": 512,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_open_v",
+      "label": "Porta V aberta",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1024,
+      "y": 512,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_closed_h",
+      "label": "Porta trancada H",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1280,
+      "y": 512,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_closed_v",
+      "label": "Porta trancada V",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1536,
+      "y": 512,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_open_h",
+      "label": "Porta trancada H aberta",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1792,
+      "y": 512,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_open_v",
+      "label": "Porta trancada V aberta",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 0,
+      "y": 768,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_closed_h",
+      "label": "Porta de nível H",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 256,
+      "y": 768,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_closed_v",
+      "label": "Porta de nível V",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 512,
+      "y": 768,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_open_h",
+      "label": "Porta de nível H aberta",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 768,
+      "y": 768,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_open_v",
+      "label": "Porta de nível V aberta",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1024,
+      "y": 768,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_closed_h",
+      "label": "Porta de casa H",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1280,
+      "y": 768,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_closed_v",
+      "label": "Porta de casa V",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1536,
+      "y": 768,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_open_h",
+      "label": "Porta de casa H aberta",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 1792,
+      "y": 768,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_open_v",
+      "label": "Porta de casa V aberta",
+      "set": "wall-detailed-christmas-3382bc",
+      "x": 0,
+      "y": 1024,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/h",
+      "label": "Horizontal",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 256,
+      "y": 1024,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/v",
+      "label": "Vertical",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 512,
+      "y": 1024,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/corner",
+      "label": "Canto",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 768,
+      "y": 1024,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/pillar",
+      "label": "Poste",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1024,
+      "y": 1024,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/window_h",
+      "label": "Janela H",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1280,
+      "y": 1024,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/window_v",
+      "label": "Janela V",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1536,
+      "y": 1024,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/arch_h",
+      "label": "Passagem H",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1792,
+      "y": 1024,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/arch_v",
+      "label": "Passagem V",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 0,
+      "y": 1280,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_closed_h",
+      "label": "Porta H",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 256,
+      "y": 1280,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_closed_v",
+      "label": "Porta V",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 512,
+      "y": 1280,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_open_h",
+      "label": "Porta H aberta",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 768,
+      "y": 1280,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_open_v",
+      "label": "Porta V aberta",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1024,
+      "y": 1280,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_closed_h",
+      "label": "Porta trancada H",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1280,
+      "y": 1280,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_closed_v",
+      "label": "Porta trancada V",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1536,
+      "y": 1280,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_open_h",
+      "label": "Porta trancada H aberta",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1792,
+      "y": 1280,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_open_v",
+      "label": "Porta trancada V aberta",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 0,
+      "y": 1536,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_closed_h",
+      "label": "Porta de nível H",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 256,
+      "y": 1536,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_closed_v",
+      "label": "Porta de nível V",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 512,
+      "y": 1536,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_open_h",
+      "label": "Porta de nível H aberta",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 768,
+      "y": 1536,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_open_v",
+      "label": "Porta de nível V aberta",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1024,
+      "y": 1536,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_closed_h",
+      "label": "Porta de casa H",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1280,
+      "y": 1536,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_closed_v",
+      "label": "Porta de casa V",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1536,
+      "y": 1536,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_open_h",
+      "label": "Porta de casa H aberta",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 1792,
+      "y": 1536,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_open_v",
+      "label": "Porta de casa V aberta",
+      "set": "wall-detailed-christmas-20e4d4",
+      "x": 0,
+      "y": 1792,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/h",
+      "label": "Horizontal",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 256,
+      "y": 1792,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/v",
+      "label": "Vertical",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 512,
+      "y": 1792,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/corner",
+      "label": "Canto",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 768,
+      "y": 1792,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/pillar",
+      "label": "Poste",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1024,
+      "y": 1792,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/window_h",
+      "label": "Janela H",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1280,
+      "y": 1792,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/window_v",
+      "label": "Janela V",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1536,
+      "y": 1792,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/arch_h",
+      "label": "Passagem H",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1792,
+      "y": 1792,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/arch_v",
+      "label": "Passagem V",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 0,
+      "y": 2048,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_closed_h",
+      "label": "Porta H",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 256,
+      "y": 2048,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_closed_v",
+      "label": "Porta V",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 512,
+      "y": 2048,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_open_h",
+      "label": "Porta H aberta",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 768,
+      "y": 2048,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_default_open_v",
+      "label": "Porta V aberta",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1024,
+      "y": 2048,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_closed_h",
+      "label": "Porta trancada H",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1280,
+      "y": 2048,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_closed_v",
+      "label": "Porta trancada V",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1536,
+      "y": 2048,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_open_h",
+      "label": "Porta trancada H aberta",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1792,
+      "y": 2048,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_locked_open_v",
+      "label": "Porta trancada V aberta",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 0,
+      "y": 2304,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_closed_h",
+      "label": "Porta de nível H",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 256,
+      "y": 2304,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_closed_v",
+      "label": "Porta de nível V",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 512,
+      "y": 2304,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_open_h",
+      "label": "Porta de nível H aberta",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 768,
+      "y": 2304,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_experience_open_v",
+      "label": "Porta de nível V aberta",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1024,
+      "y": 2304,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_closed_h",
+      "label": "Porta de casa H",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1280,
+      "y": 2304,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_closed_v",
+      "label": "Porta de casa V",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1536,
+      "y": 2304,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_open_h",
+      "label": "Porta de casa H aberta",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 1792,
+      "y": 2304,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "wall/door_house_open_v",
+      "label": "Porta de casa V aberta",
+      "set": "wall-detailed-christmas-eb85d4",
+      "x": 0,
+      "y": 2560,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/1/64",
+      "label": "Opção 1 (livre · Flux) 64×64",
+      "set": "item-santa-claus-hat-8b94eb",
+      "x": 256,
+      "y": 2560,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/1",
+      "label": "Opção 1 (livre · Flux) 32×32",
+      "set": "item-santa-claus-hat-8b94eb",
+      "x": 512,
+      "y": 2560,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "item/1/64",
+      "label": "Opção 1 (livre · Flux) 64×64",
+      "set": "item-sword-with-christmas-elements-6169ef",
+      "x": 768,
+      "y": 2560,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/1",
+      "label": "Opção 1 (livre · Flux) 32×32",
+      "set": "item-sword-with-christmas-elements-6169ef",
+      "x": 1024,
+      "y": 2560,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "item/1/64",
+      "label": "Opção 1 (livre · Flux) 64×64",
+      "set": "item-coroa-de-ouro-com-rubis-cb6c20",
+      "x": 1280,
+      "y": 2560,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/1",
+      "label": "Opção 1 (livre · Flux) 32×32",
+      "set": "item-coroa-de-ouro-com-rubis-cb6c20",
+      "x": 1536,
+      "y": 2560,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "item/1/64",
+      "label": "Opção 1 (livre · Flux) 64×64",
+      "set": "item-bau-de-natal-f48c4f",
+      "x": 1792,
+      "y": 2560,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/1",
+      "label": "Opção 1 (livre · Flux) 32×32",
+      "set": "item-bau-de-natal-f48c4f",
+      "x": 0,
+      "y": 2816,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "ground/0",
+      "label": "Variação 1",
+      "set": "ground-deserto-1c95a2",
+      "x": 256,
+      "y": 2816,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "ground/1",
+      "label": "Variação 2",
+      "set": "ground-deserto-1c95a2",
+      "x": 512,
+      "y": 2816,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "ground/2",
+      "label": "Variação 3",
+      "set": "ground-deserto-1c95a2",
+      "x": 768,
+      "y": 2816,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "ground/3",
+      "label": "Variação 4",
+      "set": "ground-deserto-1c95a2",
+      "x": 1024,
+      "y": 2816,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/edge_n",
+      "label": "Borda N",
+      "set": "ground-deserto-1c95a2",
+      "x": 1280,
+      "y": 2816,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/edge_e",
+      "label": "Borda L",
+      "set": "ground-deserto-1c95a2",
+      "x": 1536,
+      "y": 2816,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/edge_s",
+      "label": "Borda S",
+      "set": "ground-deserto-1c95a2",
+      "x": 1792,
+      "y": 2816,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/edge_w",
+      "label": "Borda O",
+      "set": "ground-deserto-1c95a2",
+      "x": 0,
+      "y": 3072,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/outer_ne",
+      "label": "Canto ext. NE",
+      "set": "ground-deserto-1c95a2",
+      "x": 256,
+      "y": 3072,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/outer_nw",
+      "label": "Canto ext. NO",
+      "set": "ground-deserto-1c95a2",
+      "x": 512,
+      "y": 3072,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/outer_se",
+      "label": "Canto ext. SE",
+      "set": "ground-deserto-1c95a2",
+      "x": 768,
+      "y": 3072,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/outer_sw",
+      "label": "Canto ext. SO",
+      "set": "ground-deserto-1c95a2",
+      "x": 1024,
+      "y": 3072,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/inner_ne",
+      "label": "Canto int. NE",
+      "set": "ground-deserto-1c95a2",
+      "x": 1280,
+      "y": 3072,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/inner_nw",
+      "label": "Canto int. NO",
+      "set": "ground-deserto-1c95a2",
+      "x": 1536,
+      "y": 3072,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/inner_se",
+      "label": "Canto int. SE",
+      "set": "ground-deserto-1c95a2",
+      "x": 1792,
+      "y": 3072,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "border/inner_sw",
+      "label": "Canto int. SO",
+      "set": "ground-deserto-1c95a2",
+      "x": 0,
+      "y": 3328,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "item/1/64",
+      "label": "Opção 1 (livre · Flux) 64×64",
+      "set": "item-armadura-mistica-6b9279",
+      "x": 256,
+      "y": 3328,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/1",
+      "label": "Opção 1 (livre · Flux) 32×32",
+      "set": "item-armadura-mistica-6b9279",
+      "x": 512,
+      "y": 3328,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "item/2/64",
+      "label": "Opção 2 (livre · Flux) 64×64",
+      "set": "item-armadura-mistica-6b9279",
+      "x": 768,
+      "y": 3328,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/2",
+      "label": "Opção 2 (livre · Flux) 32×32",
+      "set": "item-armadura-mistica-6b9279",
+      "x": 1024,
+      "y": 3328,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "item/1/64",
+      "label": "Opção 1 (livre · Flux) 64×64",
+      "set": "item-armadura-mistica-luzes-transcendendo-armadura-de-deuses-379dc9",
+      "x": 1280,
+      "y": 3328,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/1",
+      "label": "Opção 1 (livre · Flux) 32×32",
+      "set": "item-armadura-mistica-luzes-transcendendo-armadura-de-deuses-379dc9",
+      "x": 1536,
+      "y": 3328,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "item/2/64",
+      "label": "Opção 2 (livre · Flux) 64×64",
+      "set": "item-armadura-mistica-luzes-transcendendo-armadura-de-deuses-379dc9",
+      "x": 1792,
+      "y": 3328,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/2",
+      "label": "Opção 2 (livre · Flux) 32×32",
+      "set": "item-armadura-mistica-luzes-transcendendo-armadura-de-deuses-379dc9",
+      "x": 0,
+      "y": 3584,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "item/1/64",
+      "label": "Opção 1 (livre · Flux) 64×64",
+      "set": "item-armadura-mistica-luzes-transcendendo-armadura-de-deuses-dfe46f",
+      "x": 256,
+      "y": 3584,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/1",
+      "label": "Opção 1 (livre · Flux) 32×32",
+      "set": "item-armadura-mistica-luzes-transcendendo-armadura-de-deuses-dfe46f",
+      "x": 512,
+      "y": 3584,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "item/2/64",
+      "label": "Opção 2 (livre · Flux) 64×64",
+      "set": "item-armadura-mistica-luzes-transcendendo-armadura-de-deuses-dfe46f",
+      "x": 768,
+      "y": 3584,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/2",
+      "label": "Opção 2 (livre · Flux) 32×32",
+      "set": "item-armadura-mistica-luzes-transcendendo-armadura-de-deuses-dfe46f",
+      "x": 1024,
+      "y": 3584,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "item/1/64",
+      "label": "Opção 1 (livre · Flux) 64×64",
+      "set": "item-armadura-de-ossos-com-ombreiras-de-placa-com-caveira-43ef1f",
+      "x": 1280,
+      "y": 3584,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/1",
+      "label": "Opção 1 (livre · Flux) 32×32",
+      "set": "item-armadura-de-ossos-com-ombreiras-de-placa-com-caveira-43ef1f",
+      "x": 1536,
+      "y": 3584,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "key": "item/2/64",
+      "label": "Opção 2 (livre · Flux) 64×64",
+      "set": "item-armadura-de-ossos-com-ombreiras-de-placa-com-caveira-43ef1f",
+      "x": 1792,
+      "y": 3584,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "key": "item/2",
+      "label": "Opção 2 (livre · Flux) 32×32",
+      "set": "item-armadura-de-ossos-com-ombreiras-de-placa-com-caveira-43ef1f",
+      "x": 0,
+      "y": 3840,
+      "w": 32,
+      "h": 32
+    }
+  ]
+}

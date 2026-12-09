@@ -41,6 +41,32 @@ Para gerar com IA, copie `.env.example` para `.env.local` e escolha o `IMAGE_PRO
 
 Os sets ficam salvos no navegador (localStorage); ainda não há conta nem banco.
 
+## Galeria
+
+Sprites geradas pelo app com o Flux local, sem retoque manual. As pranchas estão ampliadas; os arquivos em
+tamanho real (e a exportação completa, com `manifest.json` e sprite sheet) ficam em
+[`galeria/exportacao/`](galeria/exportacao).
+
+**Itens 64×64** — armaduras, elmos, baú e espada de Natal
+
+![Itens](galeria/itens.png)
+
+**Piso do deserto** — 4 variações em padrão 2×2 que emendam sem costura, e as 12 bordas derivadas
+
+![Piso](galeria/piso.png)
+
+![Bordas do piso](galeria/piso-bordas.png)
+
+**Paredes de Natal** — canto, paredes H/V, poste, janela, passagem e portas (normal, trancada, de casa, de nível)
+
+![Paredes de Natal 1](galeria/paredes-natal-1.png)
+
+![Paredes de Natal 3](galeria/paredes-natal-3.png)
+
+Com enfeites sobrepostos (guirlanda e luzes acesas):
+
+![Paredes de Natal 2](galeria/paredes-natal-2.png)
+
 ## Estrutura
 
 ```
